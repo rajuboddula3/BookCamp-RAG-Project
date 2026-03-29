@@ -1,0 +1,10 @@
+pymupdf
+python-docx
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-groq
+sentence-transformers
+chromadb
+python-dotenv
+pydantic-settings
